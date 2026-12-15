@@ -15,7 +15,6 @@
 - Storage facility
 
 ## Guides
-- [Austin Movers for Your Home or Business Move](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/austin-movers/): Plan your Austin move with residential, commercial, and long-distance help from Austin movers. Call Mountain Movers to talk through what you need.
 - [Moving Companies in Austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/moving-companies-austin/): If you're looking for moving companies in Austin, compare the work each company will do, how it handles access at both homes, and what it puts in writing.
 - [Movers Near Me in Austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/movers-near-me-austin/): If you're searching for movers near me in austin, look for a provider that serves your pickup area and can explain how it will handle your belongings, access
 - [Long Distance Movers in Austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/long-distance-movers-austin/): If you're looking for long distance movers in Austin, choose a provider that confirms your destination, services, schedule, and responsibilities in writing
@@ -29,8 +28,8 @@
 - [Who Is the Best Mover in Austin for a Condo?](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/who-is-the-best-mover-in-austin-for-a-condo/): If you're asking, "who is the best mover in austin for a condo?" I can't name one best company for every move.
 - [Piano Movers in Austin for an Upright Piano](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/piano-movers-in-austin-for-an-upright-piano/): If you are looking for piano movers in austin for an upright piano, hire a mover who can confirm the instrument’s weight, the route out of the home, and any
 - [Storage Facility in Austin for Furniture Between Moves](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/storage-facility-in-austin-for-furniture-between-moves/): If you need a storage facility in Austin for furniture between moves, look for a provider that can explain how pickup, storage, access, and delivery fit
-- [What Insurance Do Movers in Austin Include Before Booking?](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/what-insurance-do-movers-in-austin-include-before-booking/): If you're asking, 'what insurance do movers in austin include before booking?' the short answer is that basic mover protection is often limited liability, not
 - [A homeowner’s guide to top rated movers in austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/top-rated-movers-in-austin/): Prepare for your next move with top rated movers in austin, from packing plans to storage needs. Talk with Mountain Movers in Austin today.
+- [Austin Movers for Your Home or Business Move](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/austin-movers/): Plan your Austin move with residential, commercial, and long-distance help from Austin movers. Call Mountain Movers to talk through what you need.
 - [Movers in Austin for a Move You Can Plan Clearly](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/movers-in-austin/): Get help planning a home or business relocation with movers in Austin. Talk through your moving needs with Mountain Movers and call today.
 - [How to Choose the Best Movers Austin Can Offer](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/best-movers-austin/): Compare best movers Austin homeowners can call for residential, business, piano, and storage needs. Talk with Mountain Movers about your Austin move today.
 - [A Homeowner’s Guide to the Best Movers in austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/best-movers-in-austin/): Choose best movers in austin with a clear plan for your household, business, piano, or storage move. Call Mountain Movers to discuss your Austin move.
@@ -40,6 +39,7 @@
 - [Affordable Movers Austin Homeowners Can Consider](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/affordable-movers-austin/): Compare affordable movers Austin homeowners can consider, plan your Austin move with Mountain Movers, and call today to discuss home or business moving help.
 
 ## Newsroom
+- [Austin Move Planners Can Find New Information on Local and Long-Distance Help](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/news/2026-12-15-austin-move-planners-can-find-new-information-on/): Mountain Movers has shared new information about movers in Austin, available as a YouTube video, a podcast episode and SoundCloud audio. (2026-12-15)
 - [Mountain Movers Publishes Guide to Top Rated Movers in Austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/news/2026-11-29-mountain-movers-publishes-guide-to-top-rated/): Mountain Movers published a guide to top rated movers in Austin, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-29)
 - [Mountain Movers Shares New Guide on Top Rated Movers Austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/news/2026-11-27-mountain-movers-shares-new-guide-on-top-rated/): Mountain Movers has released a guide on top rated movers Austin, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-27)
 - [Mountain Movers Publishes Guide to Local Movers in Austin](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/news/2026-11-24-mountain-movers-publishes-guide-to-local-movers-in/): Mountain Movers has published an Austin moving guide, with related video and audio materials for people considering a local move. (2026-11-24)
@@ -57,4 +57,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/mountain-movers-austin-2d48c3/news/rss.xml)
-- [Main resource site](https://mountain-movers-austin-guide.localwebsites.chatgpt.site)
+- [Main resource site](https://mountain-movers-austin-guide.localwebsites.chatgpt.site/affordable-movers-austin)
